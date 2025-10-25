@@ -739,5 +739,12 @@
         </script>
         <script type="text/javascript" src="https://klaffy.info/js\index.js"></script>
     </div>
+<script>
+document.addEventListener("click", function enableAudio() {
+  const audio = document.getElementById("audio");
+  audio.play().catch(err => console.log("Autoplay blocked:", err));
+  document.removeEventListener("click", enableAudio);
+});
+</script>
 </body>
 </html>
